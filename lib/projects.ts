@@ -45,7 +45,7 @@ export const PROJECTS: Project[] = [
     },
     stack: ['Next.js 15', 'React 19', 'TypeScript', 'PostgreSQL', 'Tailwind CSS 4'],
     started: '2026-08',
-    rev: 'A',
+    rev: 'B',
     live: 'https://rainbowdesign.com.tr',
     feature: {
       lede: {
@@ -55,6 +55,10 @@ export const PROJECTS: Project[] = [
       detail: {
         en: 'The owner describes the business in a few sentences and is walked through the rest in five steps. Every published site gets its own subdomain, so one Next.js app serves all customers behind a single wildcard domain. The data layer speaks PostgreSQL and falls back to an in-process database when none is configured, and payments sit behind a provider-neutral interface.',
         tr: 'İşletme sahibi işini birkaç cümleyle anlatıyor, gerisini beş adımda birlikte kuruyoruz. Yayınlanan her site kendi alt alan adını alıyor; tek bir Next.js uygulaması, tek bir joker alan adının arkasından bütün müşterilere hizmet veriyor. Veri katmanı PostgreSQL konuşuyor, veritabanı tanımlı değilse süreç içi bir veritabanına düşüyor; ödeme tarafı sağlayıcıdan bağımsız bir arayüzün arkasında duruyor.',
+      },
+      revision: {
+        en: 'Rev B, December 2026: ten ready-made designs to choose from, and the interface redrawn in graphite with the spectrum kept to five thin lines.',
+        tr: 'Rev B, Aralık 2026: seçilebilen on hazır tasarım; arayüz grafit zeminde yeniden çizildi, gökkuşağı beş ince çizgide kaldı.',
       },
     },
   },

@@ -35,9 +35,9 @@
 
   /* The stage colours, one per featured project, each with the dark it is
      read in. Every ink clears 4.5:1 on its ground (the second ink too). */
-  --stage-rainbow: oklch(0.88 0.16 95);
-  --stage-rainbow-ink: oklch(0.2 0.03 80);
-  --stage-rainbow-ink-2: oklch(0.33 0.04 80);
+  --stage-rainbow: oklch(0.93 0.008 260);
+  --stage-rainbow-ink: oklch(0.18 0.01 260);
+  --stage-rainbow-ink-2: oklch(0.34 0.012 260);
   --stage-spectra: oklch(0.74 0.12 248);
   --stage-spectra-ink: oklch(0.17 0.03 258);
   --stage-spectra-ink-2: oklch(0.27 0.04 258);
@@ -75,7 +75,7 @@
 @property --live {
   syntax: '<color>';
   inherits: true;
-  initial-value: oklch(0.88 0.16 95);
+  initial-value: oklch(0.93 0.008 260);
 }
 
 /* A block that carries a project's tone reads its colours from here; the
@@ -608,6 +608,13 @@
   .js .stage__head,
   .js .scene {
     background: var(--live);
+  }
+  /* Rainbow Design's own look is white light with the spectrum in a few
+     thin lines, so its scene carries one along the top edge. */
+  .scene[data-tone='rainbow'] {
+    background-image: linear-gradient(90deg, oklch(0.66 0.19 25), oklch(0.76 0.16 85), oklch(0.7 0.17 150), oklch(0.64 0.14 240), oklch(0.6 0.17 305));
+    background-size: 100% 3px;
+    background-repeat: no-repeat;
   }
   .js .scene__phone {
     outline-color: var(--live);
